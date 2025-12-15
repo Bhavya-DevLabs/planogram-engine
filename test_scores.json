@@ -1,0 +1,302 @@
+[
+  {
+    "sku_id": "TP-1",
+    "score": 1.3184105722995405,
+    "components": {
+      "velocity_component": -0.2608695652173913,
+      "margin_component": 0.783731950758202,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-2",
+    "score": 1.411999085641675,
+    "components": {
+      "velocity_component": -0.21739130434782608,
+      "margin_component": 0.8042210538754737,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-3",
+    "score": 1.5062764898692618,
+    "components": {
+      "velocity_component": -0.17391304347826086,
+      "margin_component": 0.8233873298417378,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-4",
+    "score": 1.6012098075400956,
+    "components": {
+      "velocity_component": -0.13043478260869565,
+      "margin_component": 0.84139127867111,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-5",
+    "score": 1.6967688224362576,
+    "components": {
+      "velocity_component": -0.08695652173913043,
+      "margin_component": 0.8583658531444726,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-6",
+    "score": 1.7929257960698093,
+    "components": {
+      "velocity_component": -0.043478260869565216,
+      "margin_component": 0.8744224231638916,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-7",
+    "score": 1.8896552084543234,
+    "components": {
+      "velocity_component": 0.0,
+      "margin_component": 0.8896552084543234,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-8",
+    "score": 1.9869335255371687,
+    "components": {
+      "velocity_component": 0.043478260869565216,
+      "margin_component": 0.9041446286397867,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-9",
+    "score": 2.0847389926852125,
+    "components": {
+      "velocity_component": 0.08695652173913043,
+      "margin_component": 0.9179598732703959,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "TP-10",
+    "score": 2.1830514522788884,
+    "components": {
+      "velocity_component": 0.13043478260869565,
+      "margin_component": 0.9311609000928631,
+      "strategy_component": 1.0,
+      "segment_component": 1.0
+    }
+  },
+  {
+    "sku_id": "BC-1",
+    "score": 1.7905565907639889,
+    "components": {
+      "velocity_component": 0.2608695652173913,
+      "margin_component": 0.5778851182977677,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-2",
+    "score": 1.8988518882302254,
+    "components": {
+      "velocity_component": 0.30434782608695654,
+      "margin_component": 0.6175404973813033,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-3",
+    "score": 2.0045774207428115,
+    "components": {
+      "velocity_component": 0.34782608695652173,
+      "margin_component": 0.6525190206840381,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-4",
+    "score": 2.1084209229836524,
+    "components": {
+      "velocity_component": 0.391304347826087,
+      "margin_component": 0.6838083759938891,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-5",
+    "score": 2.210859013567646,
+    "components": {
+      "velocity_component": 0.43478260869565216,
+      "margin_component": 0.7121130408099613,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-6",
+    "score": 2.3122333549149725,
+    "components": {
+      "velocity_component": 0.4782608695652174,
+      "margin_component": 0.737953175262888,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-7",
+    "score": 2.4127956318582173,
+    "components": {
+      "velocity_component": 0.5217391304347826,
+      "margin_component": 0.7617237946901266,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-8",
+    "score": 2.512735443676771,
+    "components": {
+      "velocity_component": 0.5652173913043478,
+      "margin_component": 0.783731950758202,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-9",
+    "score": 2.612198308437099,
+    "components": {
+      "velocity_component": 0.6086956521739131,
+      "margin_component": 0.8042210538754737,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "BC-10",
+    "score": 2.7112976817646715,
+    "components": {
+      "velocity_component": 0.6521739130434783,
+      "margin_component": 0.8233873298417378,
+      "strategy_component": 1.0,
+      "segment_component": 0.9
+    }
+  },
+  {
+    "sku_id": "LT-1",
+    "score": 1.4788605979207747,
+    "components": {
+      "velocity_component": -0.34782608695652173,
+      "margin_component": 0.8896552084543234,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-2",
+    "score": 1.589546820429735,
+    "components": {
+      "velocity_component": -0.30434782608695654,
+      "margin_component": 0.9041446286397867,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-3",
+    "score": 2.0541350242725933,
+    "components": {
+      "velocity_component": -0.2608695652173913,
+      "margin_component": 0.9179598732703959,
+      "strategy_component": 1.2075,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-4",
+    "score": 1.8136119757393845,
+    "components": {
+      "velocity_component": -0.21739130434782608,
+      "margin_component": 0.9311609000928631,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-5",
+    "score": 1.9268973989605107,
+    "components": {
+      "velocity_component": -0.17391304347826086,
+      "margin_component": 0.9438000077233224,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-6",
+    "score": 2.464463089704305,
+    "components": {
+      "velocity_component": -0.13043478260869565,
+      "margin_component": 0.9559230870669092,
+      "strategy_component": 1.2075,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-7",
+    "score": 2.1557730349649624,
+    "components": {
+      "velocity_component": -0.08695652173913043,
+      "margin_component": 0.9675706271505612,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-8",
+    "score": 2.2712936182212133,
+    "components": {
+      "velocity_component": -0.043478260869565216,
+      "margin_component": 0.9787785310260572,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-9",
+    "score": 2.8828996568838043,
+    "components": {
+      "velocity_component": 0.0,
+      "margin_component": 0.9895787832186365,
+      "strategy_component": 1.2075,
+      "segment_component": 1.2
+    }
+  },
+  {
+    "sku_id": "LT-10",
+    "score": 2.5043478260869563,
+    "components": {
+      "velocity_component": 0.043478260869565216,
+      "margin_component": 1.0,
+      "strategy_component": 1.0,
+      "segment_component": 1.2
+    }
+  }
+]
